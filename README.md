@@ -1,0 +1,1 @@
+Reads WebVTT text piped from the clipboard, strips timestamp headers using zero external dependencies, and reports cleaned line count on stderr.
